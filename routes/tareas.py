@@ -4,7 +4,7 @@ from config.db import get_db_connection
 
 # Crear el blueprint
 tareas_bp = Blueprint('tareas',__name__)
-#Crear un endpoint obtener tareas
+#Crear un endpoint obtener tareas de un usuario
 @tareas_bp.route('/obtener',methods=['GET'])
 @jwt_required()
 
